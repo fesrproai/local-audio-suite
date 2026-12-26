@@ -1,0 +1,4 @@
+id,task,input,duration_sec,voice,seed,format
+csv_tts_line,tts,Offline audio generation works without any cloud API key.,,af_bella,11,wav
+csv_music_bed,music,ambient calm space pad background loop,16.0,,22,wav
+csv_sfx_chime,sfx,bright UI chime ding,1.0,,33,wav

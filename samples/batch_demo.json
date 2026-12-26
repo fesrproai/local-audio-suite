@@ -1,0 +1,53 @@
+{
+  "items": [
+    {
+      "id": "tts_intro",
+      "task": "tts",
+      "input": "Welcome to the local audio suite. Every voice, music loop, and sound effect in this demo is generated offline with commercial-safe licenses.",
+      "voice": "af_heart",
+      "speed": 1.0,
+      "seed": 42,
+      "format": "wav"
+    },
+    {
+      "id": "music_lofi_loop",
+      "task": "music",
+      "input": "warm calm lofi chill background bed for tutorial video",
+      "duration_sec": 20.0,
+      "seed": 108,
+      "format": "wav"
+    },
+    {
+      "id": "music_lofi_loop_mp3",
+      "task": "music",
+      "input": "warm calm lofi chill background bed for tutorial video",
+      "duration_sec": 20.0,
+      "seed": 108,
+      "format": "mp3"
+    },
+    {
+      "id": "sfx_ui_chime",
+      "task": "sfx",
+      "input": "bright wooden UI notification chime",
+      "duration_sec": 1.4,
+      "seed": 7,
+      "format": "wav"
+    },
+    {
+      "id": "sfx_whoosh_transition",
+      "task": "sfx",
+      "input": "smooth air whoosh swipe transition",
+      "duration_sec": 1.1,
+      "seed": 19,
+      "format": "wav"
+    },
+    {
+      "id": "sfx_footstep_wood",
+      "task": "sfx",
+      "input": "two wooden floor footsteps knock",
+      "duration_sec": 1.0,
+      "seed": 31,
+      "format": "wav"
+    }
+  ]
+}
